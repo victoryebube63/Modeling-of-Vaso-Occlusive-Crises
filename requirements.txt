@@ -1,0 +1,27 @@
+# SCD VOC Prediction — Thesis Dependencies
+# Install: pip install -r requirements.txt
+# Or use conda base env (already has all packages)
+
+numpy>=2.0
+pandas>=2.0
+scipy>=1.10
+matplotlib>=3.7
+seaborn>=0.13
+scikit-learn>=1.4
+
+# Gradient Boosting
+xgboost>=3.0
+lightgbm>=4.0
+catboost>=1.2
+
+# Deep Learning
+torch>=2.0
+
+# Hyperparameter Tuning
+optuna>=4.0
+
+# Thesis Document
+python-docx>=1.0
+
+# Streamlit App (Phase 6)
+streamlit>=1.30
